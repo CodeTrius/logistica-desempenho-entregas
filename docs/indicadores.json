@@ -1,0 +1,229 @@
+{
+  "pedidos_na_base": 99441,
+  "brasil": {
+    "total": 96470,
+    "atrasados": 6534,
+    "atraso_mediano": 7.0,
+    "etapas_validas": 96281,
+    "compra_postagem": 2.2,
+    "postagem_entrega": 7.1
+  },
+  "estados": {
+    "AC": {
+      "total": 80,
+      "atrasados": 3,
+      "atraso_mediano": 24.0,
+      "etapas_validas": 80,
+      "compra_postagem": 2.79,
+      "postagem_entrega": 15.14
+    },
+    "AL": {
+      "total": 397,
+      "atrasados": 85,
+      "atraso_mediano": 7.0,
+      "etapas_validas": 397,
+      "compra_postagem": 2.69,
+      "postagem_entrega": 18.12
+    },
+    "AM": {
+      "total": 145,
+      "atrasados": 4,
+      "atraso_mediano": 8.0,
+      "etapas_validas": 145,
+      "compra_postagem": 2.23,
+      "postagem_entrega": 23.04
+    },
+    "AP": {
+      "total": 67,
+      "atrasados": 2,
+      "atraso_mediano": 72.5,
+      "etapas_validas": 67,
+      "compra_postagem": 2.77,
+      "postagem_entrega": 21.0
+    },
+    "BA": {
+      "total": 3256,
+      "atrasados": 396,
+      "atraso_mediano": 7.0,
+      "etapas_validas": 3252,
+      "compra_postagem": 2.32,
+      "postagem_entrega": 13.84
+    },
+    "CE": {
+      "total": 1279,
+      "atrasados": 176,
+      "atraso_mediano": 10.0,
+      "etapas_validas": 1278,
+      "compra_postagem": 2.21,
+      "postagem_entrega": 14.77
+    },
+    "DF": {
+      "total": 2080,
+      "atrasados": 118,
+      "atraso_mediano": 5.0,
+      "etapas_validas": 2077,
+      "compra_postagem": 2.24,
+      "postagem_entrega": 8.09
+    },
+    "ES": {
+      "total": 1995,
+      "atrasados": 214,
+      "atraso_mediano": 6.0,
+      "etapas_validas": 1989,
+      "compra_postagem": 2.41,
+      "postagem_entrega": 9.97
+    },
+    "GO": {
+      "total": 1957,
+      "atrasados": 128,
+      "atraso_mediano": 7.0,
+      "etapas_validas": 1951,
+      "compra_postagem": 2.25,
+      "postagem_entrega": 10.99
+    },
+    "MA": {
+      "total": 717,
+      "atrasados": 125,
+      "atraso_mediano": 8.0,
+      "etapas_validas": 714,
+      "compra_postagem": 2.53,
+      "postagem_entrega": 15.7
+    },
+    "MG": {
+      "total": 11354,
+      "atrasados": 519,
+      "atraso_mediano": 5.0,
+      "etapas_validas": 11327,
+      "compra_postagem": 2.18,
+      "postagem_entrega": 7.2
+    },
+    "MS": {
+      "total": 701,
+      "atrasados": 68,
+      "atraso_mediano": 6.5,
+      "etapas_validas": 699,
+      "compra_postagem": 2.23,
+      "postagem_entrega": 11.07
+    },
+    "MT": {
+      "total": 886,
+      "atrasados": 53,
+      "atraso_mediano": 8.0,
+      "etapas_validas": 883,
+      "compra_postagem": 2.37,
+      "postagem_entrega": 13.22
+    },
+    "PA": {
+      "total": 946,
+      "atrasados": 106,
+      "atraso_mediano": 9.0,
+      "etapas_validas": 945,
+      "compra_postagem": 2.53,
+      "postagem_entrega": 17.3
+    },
+    "PB": {
+      "total": 517,
+      "atrasados": 54,
+      "atraso_mediano": 7.0,
+      "etapas_validas": 517,
+      "compra_postagem": 2.74,
+      "postagem_entrega": 14.12
+    },
+    "PE": {
+      "total": 1593,
+      "atrasados": 153,
+      "atraso_mediano": 9.0,
+      "etapas_validas": 1592,
+      "compra_postagem": 2.23,
+      "postagem_entrega": 12.85
+    },
+    "PI": {
+      "total": 476,
+      "atrasados": 66,
+      "atraso_mediano": 6.0,
+      "etapas_validas": 473,
+      "compra_postagem": 2.24,
+      "postagem_entrega": 13.52
+    },
+    "PR": {
+      "total": 4923,
+      "atrasados": 199,
+      "atraso_mediano": 5.0,
+      "etapas_validas": 4912,
+      "compra_postagem": 2.26,
+      "postagem_entrega": 7.18
+    },
+    "RJ": {
+      "total": 12350,
+      "atrasados": 1495,
+      "atraso_mediano": 9.0,
+      "etapas_validas": 12330,
+      "compra_postagem": 2.21,
+      "postagem_entrega": 8.36
+    },
+    "RN": {
+      "total": 474,
+      "atrasados": 44,
+      "atraso_mediano": 8.0,
+      "etapas_validas": 474,
+      "compra_postagem": 2.35,
+      "postagem_entrega": 13.08
+    },
+    "RO": {
+      "total": 243,
+      "atrasados": 7,
+      "atraso_mediano": 5.0,
+      "etapas_validas": 243,
+      "compra_postagem": 2.09,
+      "postagem_entrega": 15.1
+    },
+    "RR": {
+      "total": 41,
+      "atrasados": 5,
+      "atraso_mediano": 10.0,
+      "etapas_validas": 41,
+      "compra_postagem": 2.29,
+      "postagem_entrega": 22.59
+    },
+    "RS": {
+      "total": 5344,
+      "atrasados": 325,
+      "atraso_mediano": 7.0,
+      "etapas_validas": 5327,
+      "compra_postagem": 2.29,
+      "postagem_entrega": 10.01
+    },
+    "SC": {
+      "total": 3546,
+      "atrasados": 291,
+      "atraso_mediano": 6.0,
+      "etapas_validas": 3534,
+      "compra_postagem": 2.29,
+      "postagem_entrega": 9.67
+    },
+    "SE": {
+      "total": 335,
+      "atrasados": 51,
+      "atraso_mediano": 9.0,
+      "etapas_validas": 334,
+      "compra_postagem": 2.61,
+      "postagem_entrega": 14.22
+    },
+    "SP": {
+      "total": 40494,
+      "atrasados": 1820,
+      "atraso_mediano": 5.0,
+      "etapas_validas": 40427,
+      "compra_postagem": 2.14,
+      "postagem_entrega": 4.41
+    },
+    "TO": {
+      "total": 274,
+      "atrasados": 27,
+      "atraso_mediano": 6.0,
+      "etapas_validas": 273,
+      "compra_postagem": 2.5,
+      "postagem_entrega": 13.12
+    }
+  }
+}

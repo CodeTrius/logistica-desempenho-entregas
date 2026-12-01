@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Prazos de entrega · CodeTrius</title>
+<link rel="stylesheet" href="style.css"><script defer src="painel.js"></script></head>
+<body><main>
+<header><div class="mast">CodeTrius <span>/ Logística</span></div><p>Brasil &nbsp;·&nbsp; Olist &nbsp;·&nbsp; 2016–2018</p></header>
+<h1>Prazos de entrega</h1>
+<label for="destino">Destino</label> <select id="destino"><option>Brasil</option></select>
+<section class="cards" aria-live="polite">
+<article><h2>Pedidos entregues</h2><strong id="total">—</strong></article>
+<article><h2>Entregues no prazo</h2><strong id="prazo">—</strong></article>
+<article><h2>Atraso mediano¹</h2><strong id="atraso">—</strong></article></section>
+<p class="note">¹ Entre os pedidos entregues depois do dia prometido.</p>
+<div class="detail"><section><h2>Tempo por etapa</h2><p class="note">Mediana em dias corridos</p>
+<div id="etapas"></div><p id="amostra" class="note"></p>
+</section><aside><h2>Onde investigar primeiro?</h2><p>No Rio de Janeiro, 1.495 de 12.350 pedidos atrasaram (12,1%). A taxa nacional foi de 6,8%.</p><p>O trecho da postagem à entrega levou 8,36 dias na mediana, contra 7,10 no Brasil. Vale investigar esse trecho por rota e transportadora.</p></aside></div>
+<section><h2>Comparação por estado</h2><label for="ordem">Ordenar por</label> <select id="ordem"><option value="atrasados">Quantidade de atrasos</option><option value="taxa">Taxa de atraso</option><option value="total">Pedidos entregues</option></select>
+<table><thead><tr><th>UF</th><th>Entregues</th><th>Atrasados</th><th>Taxa de atraso</th></tr></thead><tbody id="ranking"></tbody></table></section>
+<footer><a href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce">Dados da Olist</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> · <a href="https://github.com/CodeTrius/logistica-desempenho-entregas">Código e metodologia</a></footer>
+<p id="erro" role="alert"></p></main></body></html>
