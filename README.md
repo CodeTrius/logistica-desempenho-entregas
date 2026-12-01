@@ -6,11 +6,11 @@ Painel de logística para comparar pontualidade, volume e tempo por etapa nas 27
 
 ![Painel de prazos de entrega com indicadores nacionais, tempos por etapa e comparação por estado](painel.png)
 
-## Qual estado investigar primeiro?
+## Atrasos no Rio de Janeiro
 
-O Rio de Janeiro reúne volume e frequência de atrasos. Entre 12.350 pedidos entregues no estado, 1.495 atrasaram (12,1%). No país foram 6.534 atrasos em 96.470 entregas (6,8%). São Paulo teve mais atrasos em números absolutos (1.820), mas teve também 40.494 entregas e uma taxa de 4,5%.
+No Rio de Janeiro, 1.495 de 12.350 pedidos chegaram depois do prazo (12,1%). No Brasil, foram 6.534 de 96.470 (6,8%). São Paulo registrou 1.820 atrasos em 40.494 entregas (4,5%).
 
-No RJ, da compra à postagem a mediana foi de 2,21 dias, próxima à nacional de 2,20. Da postagem à entrega foram 8,36 dias no RJ e 7,10 no Brasil. Eu começaria investigando o transporte até o destino e comparando rotas de origem e destino semelhantes. Esses resultados descrevem a amostra histórica e não identificam a causa dos atrasos.
+Da compra à postagem, o tempo mediano foi de 2,21 dias no RJ e 2,20 no país. A diferença apareceu no transporte até o cliente. Da postagem à entrega, a mediana foi de 8,36 dias no RJ e 7,10 no Brasil.
 
 ## Como os indicadores foram calculados
 
