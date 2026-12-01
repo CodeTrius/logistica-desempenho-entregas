@@ -4,7 +4,7 @@ Painel de logística para comparar pontualidade, volume e tempo por etapa nas 27
 
 **[Abrir painel interativo](https://codetrius.github.io/logistica-desempenho-entregas/)**
 
-![Painel de prazos de entrega com indicadores nacionais, tempos por etapa e comparação por estado](painel.png)
+![Painel de prazos de entrega com indicadores nacionais, tempos por etapa e comparação por estado](painel-atrasos-rj.png)
 
 ## Atrasos no Rio de Janeiro
 
