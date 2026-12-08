@@ -16,8 +16,8 @@ def summarize(frame):
         "total": len(frame), "atrasados": len(late),
         "atraso_mediano": float(late.median()) if len(late) else None,
         "etapas_validas": len(stages),
-        "compra_postagem": round(float(((stages.postagem - stages.compra) / days).median()), 2),
-        "postagem_entrega": round(float(((stages.entrega - stages.postagem) / days).median()), 2),
+        "compra_postagem": round(float(((stages.postagem - stages.compra) / days).median()), 2) if len(stages) else None,
+        "postagem_entrega": round(float(((stages.entrega - stages.postagem) / days).median()), 2) if len(stages) else None,
     }
 
 
@@ -44,4 +44,4 @@ if __name__ == "__main__":
     parser.add_argument("zip", type=Path)
     args = parser.parse_args()
     output = Path(__file__).resolve().parents[1] / "docs" / "indicadores.json"
-    output.write_text(json.dumps(build(args.zip), indent=2) + "\n", encoding="utf-8")
+    output.write_text(json.dumps(build(args.zip), indent=2, allow_nan=False) + "\n", encoding="utf-8")

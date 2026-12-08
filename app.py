@@ -12,8 +12,8 @@ region = st.selectbox("Destino", ["Brasil", *data["estados"]])
 row = data["brasil"] if region == "Brasil" else data["estados"][region]
 cols = st.columns(3)
 cols[0].metric("Pedidos entregues", f"{row['total']:,}".replace(",", "."))
-cols[1].metric("No prazo", f"{100 * (1 - row['atrasados'] / row['total']):.1f}%".replace(".", ","))
-cols[2].metric("Atraso mediano entre atrasados", f"{row['atraso_mediano']:g} dias")
+cols[1].metric("No prazo", f"{100 * (1 - row['atrasados'] / row['total']):.1f}%".replace(".", ",") if row['total'] else "—")
+cols[2].metric("Atraso mediano entre atrasados", f"{row['atraso_mediano']:g} dias" if row['atraso_mediano'] is not None else "—")
 st.subheader("Tempo mediano por etapa")
 st.bar_chart(pd.Series({"Compra até postagem": row["compra_postagem"],
                         "Postagem até entrega": row["postagem_entrega"]}, name="Dias"))
